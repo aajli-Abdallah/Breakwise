@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: the progress knob uses the phone tertiary accent. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,28a26,26 0 1,1 0,52a26,26 0 1,1 0,-52"
+        android:strokeAlpha="0.25"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5" />
+    <path
+        android:pathData="M54,28A26,26 0 1,1 31.48,41"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="5" />
+    <path
+        android:fillColor="@android:color/system_accent3_200"
+        android:pathData="M31.48,41m-3.9,0a3.9,3.9 0 1,1 7.8,0a3.9,3.9 0 1,1 -7.8,0" />
+    <path
+        android:pathData="M46.5,44.75L46.5,63.25"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="7.5" />
+    <path
+        android:pathData="M61.5,44.75L61.5,63.25"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="7.5" />
+</vector>
